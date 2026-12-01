@@ -1,0 +1,12 @@
+name = "instabox-keepalive-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+MACHINE_ID = "replace-with-your-machine-id"
+NTFY_TOPIC = "replace-with-your-ntfy-topic"
+MARGIN_MIN = "20"
+DRY_RUN = "true"

@@ -1,0 +1,14 @@
+{
+  "name": "instabox-keepalive-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker that keeps a free Instabox machine awake 24/7 and sends ntfy alerts.",
+  "scripts": {
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
