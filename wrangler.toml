@@ -1,9 +1,14 @@
 name = "instabox-keepalive-bot"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
 
 [triggers]
 crons = ["*/5 * * * *"]
+
+[observability]
+enabled = true
 
 # Private secrets configured via `npx wrangler secret put <NAME>`:
 # - INSTABOX_API_KEY
@@ -12,4 +17,4 @@ crons = ["*/5 * * * *"]
 
 [vars]
 MARGIN_MIN = "20"
-DRY_RUN = "true"
+DRY_RUN = "false"
